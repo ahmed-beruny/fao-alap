@@ -1,0 +1,160 @@
+:root {
+  --ink: #171717;
+  --paper: #f6f3ea;
+  --white: #fffdf8;
+  --yellow: #ffe24a;
+  --muted: #5b574e;
+  --bangla:
+    "Kohinoor Bangla", "Noto Sans Bengali", "Hind Siliguri", "Bangla Sangam MN",
+    "Vrinda", sans-serif;
+  --latin:
+    ui-rounded, "SF Pro Rounded", "Nunito", system-ui, -apple-system,
+    "Segoe UI", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--latin), var(--bangla);
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+body {
+  margin: 0;
+}
+
+[lang="bn"] {
+  font-family: var(--bangla);
+}
+
+a {
+  color: var(--ink);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  background: var(--yellow);
+}
+
+.wrap {
+  max-width: 44rem;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+header {
+  background: var(--yellow);
+  border-bottom: 3px solid var(--ink);
+}
+
+header .wrap {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+header img {
+  width: 8rem;
+  height: 8rem;
+  border: 3px solid var(--ink);
+  border-radius: 50%;
+  flex: none;
+}
+
+header .small {
+  width: 3.5rem;
+  height: 3.5rem;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.4rem;
+  line-height: 1.15;
+}
+
+h1 .latin {
+  display: block;
+  font-family: var(--latin);
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+header p {
+  margin: 0.4rem 0 0;
+}
+
+main {
+  padding: 2rem 0 3rem;
+}
+
+h2 {
+  margin: 2.2rem 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+.watch {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.55rem 1.2rem;
+  background: var(--white);
+  border: 3px solid var(--ink);
+  border-radius: 999px;
+  box-shadow: 4px 4px 0 var(--ink);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.watch:hover {
+  background: var(--yellow);
+}
+
+.card {
+  background: var(--white);
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+  padding: 0.4rem 1.2rem;
+}
+
+ul {
+  padding-left: 1.2rem;
+}
+
+li + li {
+  margin-top: 0.35rem;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+footer {
+  border-top: 2px solid var(--ink);
+  padding: 1.2rem 0 2rem;
+  font-size: 0.9rem;
+}
+
+footer a + a {
+  margin-left: 1.2rem;
+}
+
+@media (max-width: 520px) {
+  header .wrap {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+}
